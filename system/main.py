@@ -10,10 +10,10 @@ df = pd.read_excel('items.xlsx')
 df.columns = df.columns.str.strip()
 
 cat_map = {
-        'CATEGORY_A': ('☒','☐','☐'),
-        'CATEGORY_B': ('☐','☒','☐'),
-        'CATEGORY_C': ('☐','☒','☐'),
-        'CATEGORY_D': ('☐','☐','☒')
+        'CATEGORY A': ('☒','☐','☐'),
+        'CATEGORY B': ('☐','☒','☐'),
+        'CATEGORY C': ('☐','☒','☐'),
+        'CATEGORY D': ('☐','☐','☒')
     }
 
 impact_map = {
