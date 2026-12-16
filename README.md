@@ -30,7 +30,7 @@ The original DOCX template is preserved, while temporary DOCX files are automati
 ## Technologies and Requirements
 
 - Python 3.10 or later
-- Microsoft Word (Windows or macOS)
+- Microsoft Word
 - Pandas
 - Python-docx
 - OpenPyXL
@@ -59,22 +59,10 @@ Activate the virtual environment.
 .venv\Scripts\activate
 ```
 
-**Linux/macOS:**
-
-```bash
-source .venv/bin/activate
-```
-
 Install the dependencies:
 
 ```bash
 pip install pandas python-docx openpyxl docx2pdf
-```
-
-Alternatively, use the requirements file:
-
-```bash
-pip install -r system/requirements.txt
 ```
 
 ## Project Structure
@@ -87,8 +75,7 @@ project/
 │
 ├── items.xlsx
 ├── template.docx
-├── README.md
-└── requirements.txt
+└── README.md
 ```
 
 ## Usage
@@ -239,7 +226,7 @@ O modelo DOCX original é preservado, enquanto os arquivos DOCX temporários sã
 ## Tecnologias e Requisitos
 
 - Python 3.10 ou superior
-- Microsoft Word (Windows ou macOS)
+- Microsoft Word
 - Pandas
 - Python-docx
 - OpenPyXL
@@ -268,22 +255,10 @@ Ative o ambiente virtual.
 .venv\Scripts\activate
 ```
 
-**Linux/macOS:**
-
-```bash
-source .venv/bin/activate
-```
-
 Instale as dependências:
 
 ```bash
 pip install pandas python-docx openpyxl docx2pdf
-```
-
-Ou utilize o arquivo de dependências:
-
-```bash
-pip install -r system/requirements.txt
 ```
 
 ## Estrutura do Projeto
@@ -296,8 +271,7 @@ project/
 │
 ├── items.xlsx
 ├── template.docx
-├── README.md
-└── requirements.txt
+└── README.md
 ```
 
 ## Como Utilizar
